@@ -1,4 +1,4 @@
-## Welcome to the Cambee wiki!
+## Cambee MAY Meeting Session!
 
 5월 13일 오후 6시 ~ ing; 모각코 시간.. 
 * 기술 스택 확실히 정하기
